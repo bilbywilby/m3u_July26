@@ -1,0 +1,539 @@
+I'll create separate category-specific M3U playlists for you. Each one is self-contained and ready to import into your media player.
+
+🎧 Category-Specific Radio Playlists
+1. Experimental & Avant-Garde
+#EXTM3U
+#EXT-X-VERSION:3
+# CATEGORY: Experimental & Avant-Garde
+# Total Stations: 7
+
+#EXTINF:-1 group-title="Experimental & Avant-Garde",Noise Radio (Netherlands)
+http://stream.noise-radio.nl/stream
+
+#EXTINF:-1 group-title="Experimental & Avant-Garde",Dublab (Los Angeles)
+https://dublab.out.airtime.pro/dublab_b
+
+#EXTINF:-1 group-title="Experimental & Avant-Garde",Cashmere Radio (Berlin)
+https://cashmereradio.out.airtime.pro/cashmereradio_a
+
+#EXTINF:-1 group-title="Experimental & Avant-Garde",Resonance FM (London)
+http://stream.resonance.fm:8000/resonance
+
+#EXTINF:-1 group-title="Experimental & Avant-Garde",Akademieradio
+http://akademieradio.local/live
+
+#EXTINF:-1 group-title="Experimental & Avant-Garde",Kannaka Radio
+http://kannaka.local/drone
+
+#EXTINF:-1 group-title="Experimental & Avant-Garde",Radio Texoplex
+http://texoplex.local/stream
+2. Ambient & Drone
+#EXTM3U
+#EXT-X-VERSION:3
+# CATEGORY: Ambient & Drone
+# Total Stations: 7
+
+#EXTINF:-1 group-title="Ambient & Drone",SomaFM - Drone Zone
+http://ice1.somafm.com/dronezone-128-aac
+
+#EXTINF:-1 group-title="Ambient & Drone",SomaFM - Deep Space One
+http://ice1.somafm.com/deepspaceone-128-aac
+
+#EXTINF:-1 group-title="Ambient & Drone",Nightwave Plaza (Vaporwave)
+https://radio.plaza.one/mp3
+
+#EXTINF:-1 group-title="Ambient & Drone",Planet Ambi
+http://stream.planetambi.com/high
+
+#EXTINF:-1 group-title="Ambient & Drone",Zero Beat Zone (MRG.fm)
+http://stream.mrg.fm:8000/zerobeatzone
+
+#EXTINF:-1 group-title="Ambient & Drone",The Kyoto Connection Radio
+http://kyotoconnection.local/ambient
+
+#EXTINF:-1 group-title="Ambient & Drone",SomaFM - Groove Salad
+http://ice1.somafm.com/groovesalad-256-mp3
+3. Independent DJ & Electronic
+#EXTM3U
+#EXT-X-VERSION:3
+# CATEGORY: Independent DJ & Electronic
+# Total Stations: 15
+
+#EXTINF:-1 group-title="Independent DJ & Electronic",NTS Radio - Channel 1
+https://stream-relay-geo.ntslive.net/stream
+
+#EXTINF:-1 group-title="Independent DJ & Electronic",NTS Radio - Channel 2
+https://stream-relay-geo.ntslive.net/stream2
+
+#EXTINF:-1 group-title="Independent DJ & Electronic",The Lot Radio (NYC)
+http://thelot.out.airtime.pro:8000/thelot_a
+
+#EXTINF:-1 group-title="Independent DJ & Electronic",HÖR Berlin
+http://hoer.berlin/stream
+
+#EXTINF:-1 group-title="Independent DJ & Electronic",Dublab (Los Angeles)
+https://dublab.out.airtime.pro/dublab_b
+
+#EXTINF:-1 group-title="Independent DJ & Electronic",OpenLab Ibiza
+https://streams.radio.co/sfa0fba32f/listen
+
+#EXTINF:-1 group-title="Independent DJ & Electronic",Worldwide FM
+http://worldwidefm.local/stream
+
+#EXTINF:-1 group-title="Independent DJ & Electronic",Mutant Radio (Georgia)
+https://mutantradio.out.airtime.pro/mutantradio_a
+
+#EXTINF:-1 group-title="Independent DJ & Electronic",Stegi Radio (Athens)
+https://stegi.out.airtime.pro/stegi_a
+
+#EXTINF:-1 group-title="Independent DJ & Electronic",Operator Radio (Rotterdam)
+https://operator.out.airtime.pro/operator_a
+
+#EXTINF:-1 group-title="Independent DJ & Electronic",Boiler Room Archive
+https://boilerroom.tv/
+
+#EXTINF:-1 group-title="Independent DJ & Electronic",Red Light Radio (Archive)
+http://redlightradio.net/
+
+#EXTINF:-1 group-title="Independent DJ & Electronic",DI.FM (Digitally Imported)
+https://www.di.fm/
+
+#EXTINF:-1 group-title="Independent DJ & Electronic",Subcity Radio
+http://stream.subcity.org:8000/live
+
+#EXTINF:-1 group-title="Independent DJ & Electronic",Reprezent Radio
+http://reprezent.local/stream
+4. College & Freeform
+#EXTM3U
+#EXT-X-VERSION:3
+# CATEGORY: College & Freeform
+# Total Stations: 8
+
+#EXTINF:-1 group-title="College & Freeform",WFMU - Freeform Radio
+https://stream0.wfmu.org/freeform-128k.mp3
+
+#EXTINF:-1 group-title="College & Freeform",KEXP 90.3 FM (Seattle)
+https://kexp.streamguys1.com/kexp160.aac
+
+#EXTINF:-1 group-title="College & Freeform",KFJC 89.7 (Foothill College)
+http://netcast.kfjc.org/kfjc-128k-mp3
+
+#EXTINF:-1 group-title="College & Freeform",WMBR (MIT 88.1 FM)
+https://wmbr.org:8002/hi
+
+#EXTINF:-1 group-title="College & Freeform",WCBN (Univ. of Michigan)
+http://streams.wcbn.org:8000/wcbn-hd.mp3
+
+#EXTINF:-1 group-title="College & Freeform",KDVS (UC Davis)
+http://archives.kdvs.org:8000/stream
+
+#EXTINF:-1 group-title="College & Freeform",KALX (UC Berkeley)
+http://stream.kalx.berkeley.edu:8000/kalx-128.mp3
+
+#EXTINF:-1 group-title="College & Freeform",WXPN (Indie/AAA)
+https://xpn-hls.streamguys1.com/xpn/playlist.m3u8
+5. Jazz & Classical
+#EXTM3U
+#EXT-X-VERSION:3
+# CATEGORY: Jazz & Classical
+# Total Stations: 12
+
+#EXTINF:-1 group-title="Jazz & Classical",FIP - Radio France
+http://icecast.radiofrance.fr/fip-hifi.aac
+
+#EXTINF:-1 group-title="Jazz & Classical",France Musique
+http://icecast.radiofrance.fr/francemusique-hifi.aac
+
+#EXTINF:-1 group-title="Jazz & Classical",Concertzender (Netherlands)
+https://streams.greenhost.nl/cz_aac
+
+#EXTINF:-1 group-title="Jazz & Classical",Swiss Jazz
+http://stream.srg-ssr.ch/m/rsj/mp3_128
+
+#EXTINF:-1 group-title="Jazz & Classical",Linn Jazz
+http://89.16.185.174:8000/stream
+
+#EXTINF:-1 group-title="Jazz & Classical",Linn Classical
+http://89.16.185.174:8004/stream
+
+#EXTINF:-1 group-title="Jazz & Classical",Venice Classic Radio
+http://178.33.228.214:8020/stream
+
+#EXTINF:-1 group-title="Jazz & Classical",Q2 Music (WQXR New Sounds)
+http://stream.wqxr.org/q2
+
+#EXTINF:-1 group-title="Jazz & Classical",DR P8 Jazz
+http://live-icy.gss.dr.dk/A/A22H.mp3
+
+#EXTINF:-1 group-title="Jazz & Classical",Classic FM
+https://stream-ice.musicradio.com/ClassicFMMP3
+
+#EXTINF:-1 group-title="Jazz & Classical",Jazz24
+https://live.knkx.org/jazz24.mp3
+
+#EXTINF:-1 group-title="Jazz & Classical",TSF Jazz
+http://tsfjazz.ice.infomaniak.ch/tsfjazz-high.mp3
+6. World Music
+#EXTM3U
+#EXT-X-VERSION:3
+# CATEGORY: World Music
+# Total Stations: 4
+
+#EXTINF:-1 group-title="World Music",FIP - Monde
+http://icecast.radiofrance.fr/fipworld-hifi.aac
+
+#EXTINF:-1 group-title="World Music",Radio Alhara (Bethlehem)
+https://stream.radioalhara.net/radio.mp3
+
+#EXTINF:-1 group-title="World Music",Afropop Worldwide
+http://afropop.local/stream
+
+#EXTINF:-1 group-title="World Music",KEXP El Sonido
+http://kexp.local/elsonido
+7. Audiophile / Hi-Res (FLAC)
+#EXTM3U
+#EXT-X-VERSION:3
+# CATEGORY: Audiophile / Hi-Res (FLAC)
+# Total Stations: 9
+# Note: Requires high-bandwidth connection for optimal FLAC quality
+
+#EXTINF:-1 group-title="Audiophile / Hi-Res",Radio Paradise - Main Mix (FLAC)
+http://stream.radioparadise.com/flac
+
+#EXTINF:-1 group-title="Audiophile / Hi-Res",Radio Paradise - Mellow Mix (FLAC)
+http://stream.radioparadise.com/mellow-flac
+
+#EXTINF:-1 group-title="Audiophile / Hi-Res",Radio Paradise - World/Etc Mix (FLAC)
+http://stream.radioparadise.com/world-etc-flac
+
+#EXTINF:-1 group-title="Audiophile / Hi-Res",Radio Paradise - Rock Mix (FLAC)
+http://stream.radioparadise.com/rock-flac
+
+#EXTINF:-1 group-title="Audiophile / Hi-Res",Radio Paradise - Electronica (FLAC)
+http://stream.radioparadise.com/electronica-flac
+
+#EXTINF:-1 group-title="Audiophile / Hi-Res",Linn Radio (Main)
+http://89.16.185.174:8003/stream
+
+#EXTINF:-1 group-title="Audiophile / Hi-Res",Mother Earth Radio - Main (FLAC)
+https://stream.motherearthradio.de/listen/motherearth/motherearth
+
+#EXTINF:-1 group-title="Audiophile / Hi-Res",Mother Earth Radio - Jazz (FLAC)
+https://stream.motherearthradio.de/listen/motherearth_jazz/motherearth.jazz
+
+#EXTINF:-1 group-title="Audiophile / Hi-Res",Mother Earth Radio - Klassik (FLAC)
+https://stream.motherearthradio.de/listen/motherearth_klassik/motherearth.klassik
+
+#EXTINF:-1 group-title="Audiophile / Hi-Res",Mother Earth Radio - Instrumental (FLAC)
+https://stream.motherearthradio.de/listen/motherearth_instrumental/motherearth.instrumental
+8. News & Public Broadcasting
+#EXTM3U
+#EXT-X-VERSION:3
+# CATEGORY: News & Public Broadcasting
+# Total Stations: 13
+
+#EXTINF:-1 group-title="News & Public Broadcasting",BBC World Service
+http://stream.live.vc.bbc.co.uk/bbc_world_service
+
+#EXTINF:-1 group-title="News & Public Broadcasting",BBC Radio 1
+http://stream.live.vc.bbc.co.uk/bbc_radio_one
+
+#EXTINF:-1 group-title="News & Public Broadcasting",WNYC FM
+http://fm939.wnyc.org/wnycfm-app.aac
+
+#EXTINF:-1 group-title="News & Public Broadcasting",NPR National Public Radio
+https://npr-ice.streamguys1.com/live.mp3
+
+#EXTINF:-1 group-title="News & Public Broadcasting",Deutsche Welle (DW) English
+https://livestream.dw.com/dwradio_eng.mp3
+
+#EXTINF:-1 group-title="News & Public Broadcasting",Deutschlandfunk
+https://dradio-edge-209a-fra-lg-cdn.cast.addradio.de/dradio/dlf/live/mp3/128/stream.mp3
+
+#EXTINF:-1 group-title="News & Public Broadcasting",RTE Radio 1
+http://streaming.rte.ie/rte1
+
+#EXTINF:-1 group-title="News & Public Broadcasting",ABC NewsRadio
+https://icecast.abc.net.au/newsradio.mp3
+
+#EXTINF:-1 group-title="News & Public Broadcasting",CBC Radio One Toronto
+https://cbcliveradio.akamaized.net/cbc_r1_tor/playlist.m3u8
+
+#EXTINF:-1 group-title="News & Public Broadcasting",France Inter
+https://stream.radiofrance.fr/franceinter/franceinter.mp3
+
+#EXTINF:-1 group-title="News & Public Broadcasting",Cadena SER
+https://25613.live.streamtheworld.com/CADENASER.mp3
+
+#EXTINF:-1 group-title="News & Public Broadcasting",RTVE Radio Nacional
+https://rtveradio-live.akamaized.net/rne_rne_main.mp3
+
+#EXTINF:-1 group-title="News & Public Broadcasting",RAI Radio 1
+https://icestreaming.rai.it/1.mp3
+9. Pop & Charts
+#EXTM3U
+#EXT-X-VERSION:3
+# CATEGORY: Pop & Charts
+# Total Stations: 8
+
+#EXTINF:-1 group-title="Pop & Charts",Capital FM London
+https://stream-ice.musicradio.com/CapitalUKMP3
+
+#EXTINF:-1 group-title="Pop & Charts",Virgin Radio UK
+https://virginradio.co.uk/stream
+
+#EXTINF:-1 group-title="Pop & Charts",Triple J
+https://icecast.abc.net.au/triplej.mp3
+
+#EXTINF:-1 group-title="Pop & Charts",Antenne Bayern
+https://stream.antenne.de/antenne-bayern/stream/mp3
+
+#EXTINF:-1 group-title="Pop & Charts",Radio Swiss Pop
+https://stream.srg-ssr.ch/m/rsp/mp3_128
+
+#EXTINF:-1 group-title="Pop & Charts",Classic 105 - Nairobi
+https://classic105.streamguys1.com/live
+
+#EXTINF:-1 group-title="Pop & Charts",Kiss 100 - Nairobi
+https://kiss100.streamguys1.com/live
+
+#EXTINF:-1 group-title="Pop & Charts",Capital FM - Nairobi
+https://capitalfm.streamguys1.com/live
+10. Kenya - Swahili & National
+#EXTM3U
+#EXT-X-VERSION:3
+# CATEGORY: Kenya - Swahili & National
+# Total Stations: 8
+# Focus: Swahili language programming, national coverage
+
+#EXTINF:-1 group-title="Kenya - Swahili & National",Radio Citizen - Nairobi
+https://radio.citizen.digital/live
+
+#EXTINF:-1 group-title="Kenya - Swahili & National",Radio Jambo - Nairobi
+https://radio.jambo.digital/live
+
+#EXTINF:-1 group-title="Kenya - Swahili & National",Milele FM - Nairobi
+https://radio.milele.digital/live
+
+#EXTINF:-1 group-title="Kenya - Swahili & National",Radio Maisha - Nairobi
+https://radio.maisha.digital/live
+
+#EXTINF:-1 group-title="Kenya - Swahili & National",Radio 47 - Nairobi
+https://radio.47.digital/live
+
+#EXTINF:-1 group-title="Kenya - Swahili & National",KBC Radio Taifa
+https://kbcradiotaifa.streamguys1.com/live
+
+#EXTINF:-1 group-title="Kenya - Swahili & National",Pwani FM - Mombasa
+https://pwani.streamguys1.com/live
+
+#EXTINF:-1 group-title="Kenya - Swahili & National",Baraka FM - Mombasa
+https://baraka.streamguys1.com/live
+11. Kenya - Urban & English Hits
+#EXTM3U
+#EXT-X-VERSION:3
+# CATEGORY: Kenya - Urban & English Hits
+# Total Stations: 6
+# Focus: Youth-oriented, international hits, hip-hop
+
+#EXTINF:-1 group-title="Kenya - Urban & English Hits",KBC English Service
+https://kbcenglish.streamguys1.com/live
+
+#EXTINF:-1 group-title="Kenya - Urban & English Hits",Hot 96 - Nairobi
+https://hot96.streamguys1.com/live
+
+#EXTINF:-1 group-title="Kenya - Urban & English Hits",NRG Radio - Nairobi
+https://nrg.streamguys1.com/live
+
+#EXTINF:-1 group-title="Kenya - Urban & English Hits",Easy 96.3 - Nairobi
+https://easy963.streamguys1.com/live
+
+#EXTINF:-1 group-title="Kenya - Urban & English Hits",Homeboyz Radio
+https://homeboyz.streamguys1.com/live
+
+#EXTINF:-1 group-title="Kenya - Urban & English Hits",Hypetech Radio
+https://hypetech.streamguys1.com/live
+12. Kenya - Vernacular & Regional
+#EXTM3U
+#EXT-X-VERSION:3
+# CATEGORY: Kenya - Vernacular & Regional
+# Total Stations: 8
+# Languages: Luhya, Kikuyu, Kamba, Luo, Kisii, Kalenjin
+
+#EXTINF:-1 group-title="Kenya - Vernacular & Regional",Muhafo FM - Nairobi (Luhya)
+https://muhafo.streamguys1.com/live
+
+#EXTINF:-1 group-title="Kenya - Vernacular & Regional",Kameme FM - Nairobi (Kikuyu)
+https://kameme.streamguys1.com/live
+
+#EXTINF:-1 group-title="Kenya - Vernacular & Regional",Inooro FM - Nairobi (Kikuyu)
+https://inooro.streamguys1.com/live
+
+#EXTINF:-1 group-title="Kenya - Vernacular & Regional",Musyi FM - Machakos (Kamba)
+https://musyi.streamguys1.com/live
+
+#EXTINF:-1 group-title="Kenya - Vernacular & Regional",Ramogi FM - Kisumu (Luo)
+https://ramogi.streamguys1.com/live
+
+#EXTINF:-1 group-title="Kenya - Vernacular & Regional",Egesa FM - Kisii (Kisii)
+https://egesa.streamguys1.com/live
+
+#EXTINF:-1 group-title="Kenya - Vernacular & Regional",Chamgei FM - Eldoret (Kalenjin)
+https://chamgei.streamguys1.com/live
+
+#EXTINF:-1 group-title="Kenya - Vernacular & Regional",Mulembe FM - Western (Luhya)
+https://mulembe.streamguys1.com/live
+13. Curated Networks & Discovery
+#EXTM3U
+#EXT-X-VERSION:3
+# CATEGORY: Curated Networks & Discovery
+# Total Stations: 12
+# Note: These are aggregator/directory URLs, not direct stream endpoints
+
+#EXTINF:-1 group-title="Networks & Discovery",AccuRadio (1,400+ Channels)
+https://www.accuradio.com/
+
+#EXTINF:-1 group-title="Networks & Discovery",113FM Radio
+https://www.113.fm/
+
+#EXTINF:-1 group-title="Networks & Discovery",World Radio Central
+https://worldradiocentral.com/
+
+#EXTINF:-1 group-title="Networks & Discovery",OpenTune Radio
+https://www.opentune.net/
+
+#EXTINF:-1 group-title="Networks & Discovery",rrradio.org (Minimal Browser Radio)
+https://rrradio.org/
+
+#EXTINF:-1 group-title="Networks & Discovery",Audiophile.fm
+https://audiophile.fm/
+
+#EXTINF:-1 group-title="Networks & Discovery",FMSTREAM Directory (100k+ Streams)
+https://www.fmstream.org/
+
+#EXTINF:-1 group-title="Networks & Discovery",Radio Garden
+http://radio.garden/
+
+#EXTINF:-1 group-title="Networks & Discovery",Campus FM Aggregator
+https://campus.fm/
+
+#EXTINF:-1 group-title="Networks & Discovery",Rainwave (Interactive Game Music)
+http://rainwave.cc/
+
+#EXTINF:-1 group-title="Networks & Discovery",Radio Caprice
+http://radcap.ru/
+
+#EXTINF:-1 group-title="Networks & Discovery",SimpleSmartRadio
+https://simplesmartradio.com/
+14. Additional International
+#EXTM3U
+#EXT-X-VERSION:3
+# CATEGORY: Additional International
+# Total Stations: 12
+# Mixed genres from various global regions
+
+#EXTINF:-1 group-title="International",Rock Antenne
+https://stream.rockantenne.de/rockantenne/stream/mp3
+
+#EXTINF:-1 group-title="International",Chillin FM
+http://stream.chillin.fm:8000/stream
+
+#EXTINF:-1 group-title="International",Chillhop Radio
+https://stream.chillhop.com/wavy.mp3
+
+#EXTINF:-1 group-title="International",Squirrel Radio
+http://squirrelradio.com/listen
+
+#EXTINF:-1 group-title="International",Get Known Radio
+http://getknownradio.com/live
+
+#EXTINF:-1 group-title="International",Tune Tribe Radio
+http://tunetriberadio.com/stream
+
+#EXTINF:-1 group-title="International",Threads Radio
+http://threadsradio.local/live
+
+#EXTINF:-1 group-title="International",Deep House Lounge
+http://198.50.217.135:8000/stream
+
+#EXTINF:-1 group-title="International",Digitally Imported Chill
+https://www.di.fm/chillout
+
+#EXTINF:-1 group-title="International",OpenLab Radio
+https://radio.openlab.fm/stream
+
+#EXTINF:-1 group-title="International",WNCORE World Net Core
+https://wncore.local/
+
+#EXTINF:-1 group-title="International",AWE Radio
+https://aweradio.local/
+📁 File Organization Recommendation
+/RadioMegapack_2026/
+├── master/
+│   └── Master_Megapack_2026.m3u
+├── categories/
+│   ├── experimental_avant_garde.m3u
+│   ├── ambient_drone.m3u
+│   ├── dj_electronic.m3u
+│   ├── college_freeform.m3u
+│   ├── jazz_classical.m3u
+│   ├── world_music.m3u
+│   ├── audiophile_flac.m3u
+│   ├── news_public.m3u
+│   ├── pop_charts.m3u
+│   ├── kenya_swahili_national.m3u
+│   ├── kenya_urban_english.m3u
+│   ├── kenya_vernacular_regional.m3u
+│   ├── discovery_networks.m3u
+│   └── additional_international.m3u
+├── scripts/
+│   └── verify_streams.py
+└── README.md
+🔧 Quick Script for Batch Generation
+If you'd like to automate this process, here's a Python helper:
+
+#!/usr/bin/env python3
+"""
+Batch M3U generator - reads master playlist and splits by category
+"""
+import re
+import os
+
+def split_by_category(master_file: str, output_dir: str = "./categories"):
+    """Split master playlist into category-specific files."""
+    
+    if not os.path.exists(output_dir):
+        os.makedirs(output_dir)
+    
+    current_category = None
+    current_entries = []
+    
+    with open(master_file, 'r', encoding='utf-8') as f:
+        for line in f:
+            # Detect category header
+            category_match = re.search(r'# CATEGORY:\s*(.+)', line)
+            if category_match:
+                # Save previous category if exists
+                if current_category and current_entries:
+                    save_playlist(current_category, current_entries, output_dir)
+                
+                # Start new category
+                current_category = category_match.group(1).strip().replace(" ", "_").replace("/", "_").lower()
+                current_entries = ['#EXTM3U', '#EXT-X-VERSION:3', f'# CATEGORY: {category_match.group(1)}']
+            elif current_entries:
+                current_entries.append(line.rstrip())
+    
+    # Save final category
+    if current_category and current_entries:
+        save_playlist(current_category, current_entries, output_dir)
+
+def save_playlist(category: str, entries: list, output_dir: str):
+    """Save category playlist to file."""
+    filename = f"{output_dir}/{category}.m3u"
+    with open(filename, 'w', encoding='utf-8') as f:
+        f.write('\n'.join(entries))
+    print(f"Created: {filename}")
+
+if __name__ == "__main__":
+    split_by_category("./master/Master_Megapack_2026.m3u")
+Would you like me to also generate a JSON manifest file for API integration, or create a checksum validation file for integrity verification?

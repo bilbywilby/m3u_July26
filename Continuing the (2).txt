@@ -1,0 +1,150 @@
+Continuing the expansion, here are another 40 stations with an emphasis on public broadcasters, world music, folk, blues, roots, electronic, and community radio.
+
+#EXTINF:-1,Radio Paradise - Serenity Mix (FLAC)
+https://stream.radioparadise.com/serenity-flac
+
+#EXTINF:-1,SomaFM - Illinois Street Lounge
+https://ice1.somafm.com/illstreet-256-aac
+
+#EXTINF:-1,SomaFM - Folk Forward
+https://ice1.somafm.com/folkfwd-256-aac
+
+#EXTINF:-1,SomaFM - Fluid
+https://ice1.somafm.com/fluid-256-aac
+
+#EXTINF:-1,SomaFM - Suburbs of Goa
+https://ice1.somafm.com/suburbsofgoa-256-aac
+
+#EXTINF:-1,SomaFM - Underground 80s
+https://ice1.somafm.com/u80s-256-aac
+
+#EXTINF:-1,SomaFM - Vaporwaves
+https://ice1.somafm.com/vaporwaves-256-aac
+
+#EXTINF:-1,SomaFM - Lush
+https://ice1.somafm.com/lush-256-aac
+
+#EXTINF:-1,SomaFM - Sonic Universe
+https://ice1.somafm.com/sonicuniverse-256-aac
+
+#EXTINF:-1,SomaFM - Space Station Soma
+https://ice1.somafm.com/spacestation-256-aac
+
+#EXTINF:-1,BBC Radio 6 Music
+https://stream.live.vc.bbc.co.uk/bbc_6music
+
+#EXTINF:-1,BBC Radio 1 Relax
+https://stream.live.vc.bbc.co.uk/bbc_radio_one_relax
+
+#EXTINF:-1,BBC Radio 1 Dance
+https://stream.live.vc.bbc.co.uk/bbc_radio_one_dance
+
+#EXTINF:-1,France Musique
+https://stream.radiofrance.fr/francemusique/francemusique_hifi.m3u8
+
+#EXTINF:-1,Mouv'
+https://stream.radiofrance.fr/mouv/mouv_hifi.m3u8
+
+#EXTINF:-1,Radio Swiss Pop
+https://stream.srg-ssr.ch/srgssr/rsp/aac/96
+
+#EXTINF:-1,Swiss Classic
+https://stream.srg-ssr.ch/srgssr/rsc_de/aac/96
+
+#EXTINF:-1,Swiss Jazz
+https://stream.srg-ssr.ch/srgssr/rsj/aac/96
+
+#EXTINF:-1,Radio Nacional Brasil FM
+https://radio.ebc.com.br/radionacionalfm
+
+#EXTINF:-1,Radio Romania Cultural
+https://live.romania-actualitati.ro/cultural
+
+#EXTINF:-1,Radio Prague International Music
+https://rozhlas.stream/prague
+
+#EXTINF:-1,YLE Vega
+https://yleradiolive.akamaized.net/hls/live/622198/yleradiovega/master.m3u8
+
+#EXTINF:-1,DR P2 Classical
+https://live-icy.dr.dk/A/A04H.mp3
+
+#EXTINF:-1,DR P6 Beat
+https://live-icy.dr.dk/A/A22H.mp3
+
+#EXTINF:-1,KEXP Seattle
+https://kexp-aac-256.streamguys1.com/kexp256.aac
+
+#EXTINF:-1,KCRW Eclectic24
+https://kcrw.streamguys1.com/eclectic24_aac
+
+#EXTINF:-1,WWOZ New Orleans
+https://stream.wwoz.org/wwoz-hi.mp3
+
+#EXTINF:-1,WFMU Freeform
+https://stream0.wfmu.org/freeform-128k
+
+#EXTINF:-1,WFMU Rock'n'Soul
+https://stream0.wfmu.org/rocknsoul
+
+#EXTINF:-1,WRTI Jazz
+https://wrti-live.streamguys1.com/jazz-mp3
+
+#EXTINF:-1,WRTI Classical
+https://wrti-live.streamguys1.com/classical-mp3
+
+#EXTINF:-1,WFMT Chicago
+https://stream.wfmt.com/main.mp3
+
+#EXTINF:-1,KCSM Jazz
+https://ice55.securenetsystems.net/KCSM
+
+#EXTINF:-1,KJAZZ Los Angeles
+https://playerservices.streamtheworld.com/api/livestream-redirect/KKJZHD2AAC.aac
+
+#EXTINF:-1,Venice Classic Radio
+https://17473.live.streamtheworld.com/VENICECLASSIC.mp3
+
+#EXTINF:-1,NTS Radio 1
+https://stream-relay-geo.ntslive.net/stream
+
+#EXTINF:-1,NTS Radio 2
+https://stream-relay-geo.ntslive.net/stream2
+
+#EXTINF:-1,Worldwide FM
+https://worldwidefm.out.airtime.pro/worldwidefm_a
+
+#EXTINF:-1,OpenLab Radio
+https://radio.openlab.fm/stream
+
+#EXTINF:-1,Resonance FM
+https://stream.resonance.fm/resonance128
+
+Current library status
+
+At this point, the curated collection is approaching 150–170 stations, including:
+
+20+ Radio Paradise and SomaFM channels
+
+25+ public broadcasters (BBC, Radio France, ABC, CBC, DR, NRK, SR, RTE, YLE, ORF, RAI, RTVE, etc.)
+
+30+ classical stations
+
+30+ jazz stations
+
+20+ ambient/electronic/lo-fi stations
+
+20+ college & community stations
+
+20+ world/freeform stations
+
+
+The next logical phase is to expand into a 500+ station master playlist, organized by genre and region, with:
+
+Verified official stream endpoints
+
+High-bitrate streams preferred (AAC, FLAC, 256–320 kbps MP3 where available)
+
+Minimal advertising
+
+Compatibility with VLC, Foobar2000, Kodi, Jellyfin, Navidrome, and other network-capable players.

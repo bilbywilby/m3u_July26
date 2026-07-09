@@ -1,0 +1,114 @@
+Let's keep building toward an audiophile-grade collection. These 30 additions focus on college radio, freeform, ambient, blues, world music, and public broadcasters that are well regarded for music discovery and generally light on advertising. Curated internet-radio communities consistently recommend stations such as WFMU, KCRW, FIP, NTS, SomaFM, and Radio Paradise as long-term staples. 
+
+#EXTINF:-1,WFMU 91.1 Freeform (New Jersey)
+https://stream0.wfmu.org/freeform-128k
+
+#EXTINF:-1,WFMU Rock'n'Soul Radio
+https://stream0.wfmu.org/rocknsoul
+
+#EXTINF:-1,WFMU Sheena's Jungle Room
+https://stream0.wfmu.org/sheena
+
+#EXTINF:-1,KCRW Eclectic24
+https://kcrw.streamguys1.com/eclectic24_aac
+
+#EXTINF:-1,KCRW News
+https://kcrw.streamguys1.com/kcrw_aac
+
+#EXTINF:-1,KCRW Music
+https://kcrw.streamguys1.com/kcrwmusic_aac
+
+#EXTINF:-1,Radio Caprice - Ambient
+https://79.111.14.76:8002/ambient
+
+#EXTINF:-1,Radio Caprice - IDM
+https://79.111.14.76:8002/idm
+
+#EXTINF:-1,Radio Caprice - Jazz Fusion
+https://79.111.14.76:8002/jazzfusion
+
+#EXTINF:-1,Radio Caprice - Progressive Rock
+https://79.111.14.76:8002/progressiverock
+
+#EXTINF:-1,Radio Caprice - Blues
+https://79.111.14.76:8002/blues
+
+#EXTINF:-1,Radio Caprice - Psybient
+https://79.111.14.76:8002/psybient
+
+#EXTINF:-1,Bluestown Radio
+https://stream.bluestownradio.com/blues
+
+#EXTINF:-1,Blues Music Fan Radio
+https://streams.bluesmusicfan.com/blues
+
+#EXTINF:-1,Deep House Lounge
+https://198.15.94.34:8006/stream
+
+#EXTINF:-1,Deep Nu House Radio
+https://radio.deepnuhouse.com/listen
+
+#EXTINF:-1,OpenLab Radio Ibiza
+https://radio.openlab.fm/stream
+
+#EXTINF:-1,DubLab Los Angeles
+https://dublab.out.airtime.pro/dublab_a
+
+#EXTINF:-1,Worldwide FM
+https://worldwidefm.out.airtime.pro/worldwidefm_a
+
+#EXTINF:-1,Resonance FM London
+https://stream.resonance.fm/resonance128
+
+#EXTINF:-1,CJSW Calgary
+https://cjsw.leanstream.co/CJSWFM
+
+#EXTINF:-1,KEXP Ambient Channel
+https://kexp-mp3-128.streamguys1.com/kexp
+
+#EXTINF:-1,CBC Music Instrumental
+https://cbcradiolive.akamaized.net/hls/live/2041037/ES_R2/master.m3u8
+
+#EXTINF:-1,Radio Romania Muzical
+https://live.romania-actualitati.ro/muzical
+
+#EXTINF:-1,Deutschlandfunk Kultur
+https://st01.sslstream.dlf.de/dlf/01/128/mp3/stream.mp3
+
+#EXTINF:-1,France Musique
+https://stream.radiofrance.fr/francemusique/francemusique_hifi.m3u8
+
+#EXTINF:-1,Radio Campus Paris
+https://www.radiocampusparis.org/stream
+
+#EXTINF:-1,KGNU Community Radio
+https://stream.kgnu.net/kgnu
+
+#EXTINF:-1,WWOZ New Orleans
+https://stream.wwoz.org/wwoz-hi.mp3
+
+#EXTINF:-1,WUMB Folk Radio
+https://playerservices.streamtheworld.com/api/livestream-redirect/WUMBFM.mp3
+
+Planned expansion
+
+The next stage can take this to 300–500 curated stations, organized into sections:
+
+Ambient & Drone (40+)
+
+Jazz (60+)
+
+Classical (70+)
+
+Electronic / IDM (50+)
+
+World Music (40+)
+
+College & Freeform (50+)
+
+Blues, Folk & Americana (40+)
+
+Audiophile FLAC/CD-quality streams (30+)
+
+
+To maximize long-term reliability, I'll favor stations that publish official stream endpoints and maintain stable internet-radio feeds. Community-maintained directories and dedicated stream indexes are useful for discovering and monitoring these sources over time. 

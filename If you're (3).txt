@@ -1,0 +1,143 @@
+If you're looking for niche, freemium, curator-driven radio rather than mainstream stations, these are among the best discoveries.
+
+Ambient / Experimental
+
+The Kyoto Connection — Japanese ambient, environmental, new age; listener-supported.
+
+The Lot Radio — Independent NYC DJs and eclectic electronic programming. 
+
+Cashmere Radio — Berlin experimental and underground.
+
+Red Light Radio — Amsterdam electronic, house, techno. 
+
+Mutant Radio — Georgia-based underground electronic.
+
+Stegi Radio — Athens independent electronic.
+
+Operator Radio — Rotterdam underground dance.
+
+
+College / Freeform
+
+KFJC 89.7 — Legendary freeform; noise, jazz, world, experimental.
+
+WMBR — MIT's eclectic station.
+
+WCBN — University of Michigan freeform.
+
+KDVS — UC Davis independent programming.
+
+KALX — UC Berkeley.
+
+KAOS Olympia — Community radio with eclectic programming.
+
+WXPN — AAA/indie discovery.
+
+WFMU — One of the world's best freeform stations. 
+
+
+Jazz / Classical
+
+SwissGroove
+
+Venice Classic Radio
+
+Linn Jazz
+
+Linn Classical
+
+Q2 Music
+
+Swiss Jazz
+
+France Musique
+
+DR P8 Jazz
+
+
+World Music
+
+KEXP El Sonido
+
+FIP Monde
+
+Radio Garden discoveries
+
+Afropop Worldwide
+
+Radio Alhara
+
+Worldwide FM
+
+
+Electronic / Club
+
+DI.FM (free tier)
+
+Digitally Imported Chill
+
+Deep House Lounge
+
+OpenLab Ibiza
+
+NTS Radio
+
+Subcity Radio
+
+Reprezent Radio
+
+Threads Radio
+
+
+Audiophile / High-Resolution
+
+Radio Paradise FLAC
+
+Radio Paradise Mellow FLAC
+
+Radio Paradise Global FLAC
+
+Radio Paradise Electronica FLAC
+
+Linn Radio
+
+Mother Earth Radio (FLAC where available)
+
+
+Discovery Platforms
+
+These aren't stations—they're invaluable for finding obscure streams:
+
+[FMStream Directory](https://www.fmstream.org/?utm_source=chatgpt.com)
+
+[Indie Radio Player](https://indieradioplayer.com/?utm_source=chatgpt.com)
+
+[rrradio (minimal ad-free player)](https://rrradio.org/?utm_source=chatgpt.com)
+
+[SimpleSmartRadio (55k+ stations)](https://simplesmartradio.com/?utm_source=chatgpt.com)
+
+[Radioteka Directory](https://radioteka.org/?utm_source=chatgpt.com)
+
+
+These directories expose thousands of community and niche stations while allowing searches by bitrate, codec, country, genre, or language. 
+
+Next step
+
+A particularly useful project would be building a "Radio Megapack 2026" containing:
+
+1,000+ verified stations
+
+Organized into 50+ genres
+
+Bitrate, codec, country, and language metadata
+
+FLAC/AAC/MP3 quality tags
+
+Geographic grouping
+
+Dead-link filtering
+
+Automatic update scripts for stale endpoints
+
+
+That would produce a comprehensive M3U suitable for VLC, Foobar2000, Kodi, Jellyfin, Navidrome, and internet-radio hardware.

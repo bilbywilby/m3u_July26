@@ -1,0 +1,116 @@
+Continuing the expansion, here are 30 additional curated stations emphasizing freeform, ambient, experimental, classical, jazz, and public radio. Many of these are regularly recommended by internet-radio communities alongside SomaFM, FIP, Radio Paradise, and NTS. 
+
+#EXTINF:-1,FIP Jazz
+https://stream.radiofrance.fr/fipjazz/fipjazz_hifi.m3u8
+
+#EXTINF:-1,FIP Groove
+https://stream.radiofrance.fr/fipgroove/fipgroove_hifi.m3u8
+
+#EXTINF:-1,FIP Rock
+https://stream.radiofrance.fr/fiprock/fiprock_hifi.m3u8
+
+#EXTINF:-1,FIP Electro
+https://stream.radiofrance.fr/fipelectro/fipelectro_hifi.m3u8
+
+#EXTINF:-1,FIP Monde
+https://stream.radiofrance.fr/fipmonde/fipmonde_hifi.m3u8
+
+#EXTINF:-1,Radio Swiss Pop
+https://stream.srg-ssr.ch/srgssr/rsp/aac/96
+
+#EXTINF:-1,Radio Swiss Classic
+https://stream.srg-ssr.ch/srgssr/rsc_de/aac/96
+
+#EXTINF:-1,Radio Swiss Jazz (128k MP3)
+https://stream.srg-ssr.ch/srgssr/rsj/mp3/128
+
+#EXTINF:-1,Linn Radio
+https://radio.linn.co.uk/listen/linn-radio/stream
+
+#EXTINF:-1,Linn Classical
+https://radio.linn.co.uk/listen/linn-classical/stream
+
+#EXTINF:-1,Linn Jazz
+https://radio.linn.co.uk/listen/linn-jazz/stream
+
+#EXTINF:-1,NTS Radio 1
+https://stream-relay-geo.ntslive.net/stream
+
+#EXTINF:-1,NTS Radio 2
+https://stream-relay-geo.ntslive.net/stream2
+
+#EXTINF:-1,WRTI Classical
+https://wrti-live.streamguys1.com/classical-mp3
+
+#EXTINF:-1,WRTI Jazz
+https://wrti-live.streamguys1.com/jazz-mp3
+
+#EXTINF:-1,KCSM Jazz
+https://ice55.securenetsystems.net/KCSM
+
+#EXTINF:-1,WFMT Chicago
+https://stream.wfmt.com/main.mp3
+
+#EXTINF:-1,KDFC San Francisco
+https://playerservices.streamtheworld.com/api/livestream-redirect/KDFCFMAAC.aac
+
+#EXTINF:-1,KJAZZ Los Angeles
+https://playerservices.streamtheworld.com/api/livestream-redirect/KKJZHD2AAC.aac
+
+#EXTINF:-1,ABC Jazz Australia
+https://live-radio01.mediahubaustralia.com/JAZ/mp3/
+
+#EXTINF:-1,Jazz Radio Network - Classical Jazz
+https://ec1.yesstreaming.net:2905/stream
+
+#EXTINF:-1,Jazz Radio Network - Jazz Lovers
+https://ec1.yesstreaming.net:2945/stream
+
+#EXTINF:-1,Jazz Radio Network - Gospel Jazz
+https://ec1.yesstreaming.net:1145/stream
+
+#EXTINF:-1,Jazz Radio Network - Jazz Vespers
+https://ec1.yesstreaming.net:1365/stream
+
+#EXTINF:-1,Venice Classic Radio
+https://17473.live.streamtheworld.com/VENICECLASSIC.mp3
+
+#EXTINF:-1,1.FM Absolute Chillout
+https://strm112.1.fm/chilloutlounge_mobile_mp3
+
+#EXTINF:-1,1.FM Ambient Psy
+https://strm112.1.fm/ambientpsy_mobile_mp3
+
+#EXTINF:-1,1.FM Otto's Baroque Music
+https://strm112.1.fm/baroque_mobile_mp3
+
+#EXTINF:-1,SwissGroove
+https://relay.stream.audio/swissgroove
+
+#EXTINF:-1,Q2 Music (Contemporary Classical)
+https://stream.wqxr.org/q2-web
+
+The Radio Swiss family publishes official AAC and MP3 endpoints, Linn offers three 320 kbps MP3 stations, and NTS continues to provide direct relay URLs for hardware players. 
+
+A logical next expansion would add another 100+ stations covering:
+
+Ambient & drone
+
+College/freeform (WFMU, KCRW, KEXP specialty)
+
+Blues & roots
+
+Progressive rock
+
+World music
+
+Folk & Americana
+
+Electronic & IDM
+
+High-resolution FLAC streams
+
+Public broadcasters from Europe, Japan, Australia, and North America
+
+
+This would produce a curated playlist of roughly 200–250 verified stations while maintaining a focus on audio quality and minimal advertising.

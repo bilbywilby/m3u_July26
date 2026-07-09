@@ -1,0 +1,80 @@
+Here are 25 additional high-quality stations to extend your M3U. I've prioritized official/public streams, minimal advertising, and strong audio quality.
+
+#EXTINF:-1,Radio Swiss Jazz (96k AAC+)
+https://stream.srg-ssr.ch/srgssr/rsj/aac/96
+
+#EXTINF:-1,Radio Swiss Classic (96k AAC+)
+https://stream.srg-ssr.ch/srgssr/rsc_de/aac/96
+
+#EXTINF:-1,WRTI Classical (Philadelphia)
+https://wrti-live.streamguys1.com/classical-mp3
+
+#EXTINF:-1,WRTI Jazz (Philadelphia)
+https://wrti-live.streamguys1.com/jazz-mp3
+
+#EXTINF:-1,NTS Radio 1
+https://stream-relay-geo.ntslive.net/stream
+
+#EXTINF:-1,NTS Radio 2
+https://stream-relay-geo.ntslive.net/stream2
+
+#EXTINF:-1,Linn Jazz
+https://radio.linn.co.uk/listen/linn-jazz/stream
+
+#EXTINF:-1,Linn Classical
+https://radio.linn.co.uk/listen/linn-classical/stream
+
+#EXTINF:-1,Linn Radio
+https://radio.linn.co.uk/listen/linn-radio/stream
+
+#EXTINF:-1,WFMT Chicago Classical
+https://stream.wfmt.com/main.mp3
+
+#EXTINF:-1,KDFC San Francisco Classical
+https://playerservices.streamtheworld.com/api/livestream-redirect/KDFCFMAAC.aac
+
+#EXTINF:-1,KJAZZ 88.1 Los Angeles
+https://playerservices.streamtheworld.com/api/livestream-redirect/KKJZHD2AAC.aac
+
+#EXTINF:-1,KCSM Jazz
+https://ice55.securenetsystems.net/KCSM
+
+#EXTINF:-1,FIP Jazz
+https://stream.radiofrance.fr/fipjazz/fipjazz_hifi.m3u8
+
+#EXTINF:-1,FIP Groove
+https://stream.radiofrance.fr/fipgroove/fipgroove_hifi.m3u8
+
+#EXTINF:-1,FIP Monde
+https://stream.radiofrance.fr/fipmonde/fipmonde_hifi.m3u8
+
+#EXTINF:-1,FIP Electro
+https://stream.radiofrance.fr/fipelectro/fipelectro_hifi.m3u8
+
+#EXTINF:-1,FIP Rock
+https://stream.radiofrance.fr/fiprock/fiprock_hifi.m3u8
+
+#EXTINF:-1,Venice Classic Radio
+https://17473.live.streamtheworld.com/VENICECLASSIC.mp3
+
+#EXTINF:-1,Jazz Radio - Classic Jazz
+https://jazz-wr04.ice.infomaniak.ch/jazz-wr04-128.mp3
+
+#EXTINF:-1,ABC Jazz (Australia)
+https://live-radio01.mediahubaustralia.com/JAZ/mp3/
+
+#EXTINF:-1,CBC Music
+https://cbcradiolive.akamaized.net/hls/live/2041037/ES_R2/master.m3u8
+
+#EXTINF:-1,Otto's Baroque Music
+https://strm112.1.fm/baroque_mobile_mp3
+
+#EXTINF:-1,1.FM Absolute Chillout
+https://strm112.1.fm/chilloutlounge_mobile_mp3
+
+#EXTINF:-1,1.FM Ambient Psy
+https://strm112.1.fm/ambientpsy_mobile_mp3
+
+These additions are based on official published stream information and widely recommended stations. Radio Swiss Jazz, Radio Swiss Classic, and WRTI publish direct stream URLs for internet-radio devices. Community consensus also consistently recommends Linn, Venice Classic Radio, KCSM, Jazz24, Radio Swiss Jazz, and NTS for high-quality, low-interruption listening. 
+
+A full "ultimate" playlist can realistically reach 250–400 curated stations while remaining high quality. I can continue expanding it by genre (ambient, jazz, classical, indie, electronic, world, blues, lo-fi, progressive, public radio, and audiophile streams) with verified endpoints only.

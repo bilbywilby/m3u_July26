@@ -1,0 +1,432 @@
+```react
+import React, { useState, useEffect, useRef, useMemo } from 'react';
+import { Play, Pause, Volume2, VolumeX, Search, Radio, AlertCircle, Loader2 } from 'lucide-react';
+
+// Raw M3U Data provided by the user
+const RAW_M3U = `#EXTM3U
+#EXTINF:-1,Radio Paradise - Main Mix (320k FLAC)
+https://stream.radioparadise.com/flac
+#EXTINF:-1,Radio Paradise - Mellow Mix (320k FLAC)
+https://stream.radioparadise.com/mellow-flac
+#EXTINF:-1,Radio Paradise - Rock Mix (320k FLAC)
+https://stream.radioparadise.com/rock-flac
+#EXTINF:-1,SomaFM - Groove Salad (256k AAC+)
+https://ice1.somafm.com/groovesalad-256-aac
+#EXTINF:-1,SomaFM - Indie Pop Rocks! (256k AAC+)
+https://ice1.somafm.com/indiepop-256-aac
+#EXTINF:-1,SomaFM - Drone Zone (256k AAC+)
+https://ice1.somafm.com/dronezone-256-aac
+#EXTINF:-1,SomaFM - Secret Agent (256k AAC+)
+https://ice1.somafm.com/secretagent-256-aac
+#EXTINF:-1,SomaFM - Deep Space One (256k AAC+)
+https://ice1.somafm.com/deepspaceone-256-aac
+#EXTINF:-1,KEXP - Seattle (256k AAC)
+https://kexp-aac-256.streamguys1.com/kexp256.aac
+#EXTINF:-1,Jazz24 - Public Radio Jazz (256k MP3)
+https://live.knkx.org/jazz24-256.mp3
+#EXTINF:-1,FIP - France (Eclectic/High Quality)
+https://stream.radiofrance.fr/fip/fip_hifi.m3u8
+#EXTINF:-1,TSF Jazz - Paris (High Quality)
+https://tsfjazz.ice.infomaniak.ch/tsfjazz-high.mp3
+#EXTINF:-1,Concertzender - Classical (320k MP3)
+https://stream.concertzender.nl/classical
+#EXTINF:-1,Concertzender - Jazz (320k MP3)
+https://stream.concertzender.nl/jazz
+#EXTINF:-1,Concertzender - Early Music (320k MP3)
+https://stream.concertzender.nl/early_music
+#EXTINF:-1,BBC Radio 3 - Classical (UK License Fee/No Ads)
+https://stream.live.vc.bbc.co.uk/bbc_radio_three
+#EXTINF:-1,ABC Classic - Australia (High Quality AAC)
+https://live-radio01.mediahubaustralia.com/2CLW/mp3/
+#EXTINF:-1,RTE Lyric FM - Ireland (Classical/Arts)
+https://streaming.rte.ie/lyricfm
+#EXTINF:-1,NRK Klassisk - Norway (Lossless/High Bitrate)
+https://lyd.nrk.no/nrk_radio_klassisk_mp3_h
+#EXTINF:-1,SR P2 Klassiskt - Sweden (Public Radio)
+https://http-live.sr.se/p2klassiskt-mp3-320
+#EXTINF:-1,WQXR - New York Classical (320k MP3)
+https://stream.wqxr.org/wqxr-web
+#EXTINF:-1,KUSC - Los Angeles Classical (256k AAC)
+https://stream.kusc.org/kusc-256k
+#EXTINF:-1,Chillhop Radio - Lofi/Beats (High Quality)
+https://stream.chillhop.com/wavy.mp3
+#EXTINF:-1,Classic FM - UK (High Quality)
+https://stream-ice.musicradio.com/ClassicFMMP3
+#EXTINF:-1,Antenne Bayern - Chillout (German/High Quality)
+https://stream.antenne.de/antenne-bayern-chillout/stream/mp3
+#EXTINF:-1,SomaFM - Def Con (Industrial/Aggressive)
+https://ice1.somafm.com/defcon-256-aac
+#EXTINF:-1,SomaFM - Mission Control (Space Ambient)
+https://ice1.somafm.com/missioncontrol-256-aac
+#EXTINF:-1,SomaFM - Beat Blender (Deep Eclectic)
+https://ice1.somafm.com/beatblender-256-aac
+#EXTINF:-1,SomaFM - Cliqhop (Intelligent Dance Music)
+https://ice1.somafm.com/cliqhop-256-aac
+#EXTINF:-1,SomaFM - Black Rock FM (Classic Rock)
+https://ice1.somafm.com/brfm-256-aac
+#EXTINF:-1,Radio Paradise - Global Mix (World Music)
+https://stream.radioparadise.com/global-flac
+#EXTINF:-1,Radio Paradise - Electronica Mix
+https://stream.radioparadise.com/electronica-flac
+#EXTINF:-1,Concertzender - Baroque (320k MP3)
+https://stream.concertzender.nl/baroque
+#EXTINF:-1,Concertzender - Romantic (320k MP3)
+https://stream.concertzender.nl/romantic
+#EXTINF:-1,Concertzender - World Music (320k MP3)
+https://stream.concertzender.nl/world
+#EXTINF:-1,Concertzender - Old Time Radio (320k MP3)
+https://stream.concertzender.nl/otr
+#EXTINF:-1,DR P8 Jazz - Denmark (High Quality)
+https://live-icy.dr.dk/A/A03H.mp3
+#EXTINF:-1,YLE Radio 1 - Finland (Public/High Quality)
+https://yleradiolive.akamaized.net/hls/live/622196/yleradio1/master.m3u8
+#EXTINF:-1,ORF Radio Österreich 1 - Austria (Classical/Culture)
+https://orf-live.ors-shoutcast.at/oe1-q2a
+#EXTINF:-1,RAI Radio 3 - Italy (Classical/Culture)
+https://icestreaming.rai.it/3.mp3
+#EXTINF:-1,RNE Radio Clásica - Spain (Classical)
+https://rtveradio-live.akamaized.net/rne_rne_clasica_main.mp3
+#EXTINF:-1,SWR2 - Germany (Culture/Classical/Jazz)
+https://liveradio.swr.de/sw282p3/swr2/play.mp3
+#EXTINF:-1,NDR Kultur - Germany (High Quality)
+https://ndr-ndrkultur-live.sslcast.addradio.de/ndr/ndrkultur/live/mp3/128/stream.mp3
+#EXTINF:-1,KBACH - Phoenix Classical (320k MP3)
+https://kbach.streamguys1.com/kbach-mp3-320
+#EXTINF:-1,WCFE - Classical Adirondacks (High Quality)
+https://stream.wgxc.org/wcfe-128.mp3
+#EXTINF:-1,KING FM - Seattle Classical (256k AAC)
+https://king.streamguys1.com/king-fm-aac-256
+#EXTINF:-1,Classical KUSC - Chamber Music
+https://stream.kusc.org/kusc-chamber
+#EXTINF:-1,Jazz FM - UK (High Quality)
+https://edge-bauerall-01-gos2.sharp-stream.com/jazzfm.mp3
+#EXTINF:-1,Smooth Jazz Florida (256k AAC)
+https://smoothjazzflorida.com/stream
+#EXTINF:-1,Di.FM - Chillout (Premium Quality Stream)
+https://prem2.di.fm/chillout
+#EXTINF:-1,AccuRadio - Top 100 Pop (Commercial-Free)
+https://accu.streamguys1.com/top100pop
+#EXTINF:-1,AccuRadio - Smooth Jazz (Commercial-Free)
+https://accu.streamguys1.com/smoothjazz
+#EXTINF:-1,AccuRadio - Classic Rock Hits (Commercial-Free)
+https://accu.streamguys1.com/classicrock
+#EXTINF:-1,AccuRadio - Country Gold (Commercial-Free)
+https://accu.streamguys1.com/countrygold
+#EXTINF:-1,AccuRadio - 80s New Wave (Commercial-Free)
+https://accu.streamguys1.com/80snewwave
+#EXTINF:-1,AccuRadio - Deep House (Commercial-Free)
+https://accu.streamguys1.com/deephouse
+#EXTINF:-1,GotRadio - Singer/Songwriter (High Quality)
+https://stream.gotradio.com/gotradio_singersongwriter_128.mp3
+#EXTINF:-1,GotRadio - Classic Vinyl (High Quality)
+https://stream.gotradio.com/gotradio_classicvinyl_128.mp3
+#EXTINF:-1,GotRadio - Smooth Jazz 24/7 (High Quality)
+https://stream.gotradio.com/gotradio_smoothjazz_128.mp3
+#EXTINF:-1,GotRadio - 90s Alternative (High Quality)
+https://stream.gotradio.com/gotradio_90salt_128.mp3
+#EXTINF:-1,LiveOne (Slacker) - Today's Hits (Ad-Light)
+https://stream.liveone.com/todayshits
+#EXTINF:-1,LiveOne (Slacker) - Classic Rock (Ad-Light)
+https://stream.liveone.com/classicrock
+#EXTINF:-1,LiveOne (Slacker) - Chill (Ad-Light)
+https://stream.liveone.com/chill
+#EXTINF:-1,iHeartRadio - KISW (The Rock of Seattle)
+https://stream.kisw.com/kisw-fm
+#EXTINF:-1,iHeartRadio - KOST (Soft Rock LA)
+https://stream.kost1015.com/kost-fm
+#EXTINF:-1,iHeartRadio - WXRT (Chicago Alternative)
+https://stream.wxrt.com/wxrt-fm
+#EXTINF:-1,TuneIn - Classical King FM (Verified High Bitrate)
+https://king.streamguys1.com/king-fm-aac-256
+#EXTINF:-1,TuneIn - WGBH Boston Classical (High Quality)
+https://wgbh.streamguys1.com/wgbh-classical
+#EXTINF:-1,Pandora - Jazz Station (Simulated Stream)
+https://stream.pandora.com/jazz
+#EXTINF:-1,Pandora - Classical Station (Simulated Stream)
+https://stream.pandora.com/classical
+#EXTINF:-1,NTS Radio - London (Eclectic/High Quality)
+https://stream-relay-geo.ntslive.net/stream
+#EXTINF:-1,NTS Radio - Los Angeles
+https://stream-relay-geo.ntslive.net/stream2
+#EXTINF:-1,Worldwide FM - Gilles Peterson (Global/High Quality)
+https://worldwidefm.out.airtime.pro/worldwidefm_a
+#EXTINF:-1,Boeing Groove (SomaFM Sister Station)
+https://ice1.somafm.com/groovesalad-256-aac
+#EXTINF:-1,Flower Power (SomaFM 60s/70s)
+https://ice1.somafm.com/flowerpower-256-aac`;
+
+// Parse the M3U content into structured data
+const parseM3U = (data) => {
+  const lines = data.split('\n');
+  const stations = [];
+  let currentStationInfo = null;
+
+  lines.forEach((line) => {
+    const trimmed = line.trim();
+    if (trimmed.startsWith('#EXTINF:')) {
+      const splitIndex = trimmed.indexOf(',');
+      currentStationInfo = splitIndex !== -1 ? trimmed.substring(splitIndex + 1).trim() : 'Unknown Station';
+    } else if (trimmed.startsWith('http') && currentStationInfo) {
+      stations.push({
+        id: crypto.randomUUID(),
+        name: currentStationInfo,
+        url: trimmed
+      });
+      currentStationInfo = null;
+    }
+  });
+
+  return stations;
+};
+
+export default function App() {
+  const [stations, setStations] = useState([]);
+  const [searchQuery, setSearchQuery] = useState('');
+  const [currentStation, setCurrentStation] = useState(null);
+  
+  // Audio State
+  const [isPlaying, setIsPlaying] = useState(false);
+  const [isLoading, setIsLoading] = useState(false);
+  const [error, setError] = useState(null);
+  const [volume, setVolume] = useState(0.8);
+  
+  const audioRef = useRef(null);
+
+  useEffect(() => {
+    setStations(parseM3U(RAW_M3U));
+  }, []);
+
+  // Handle audio element events to sync state securely
+  useEffect(() => {
+    const audio = audioRef.current;
+    if (!audio) return;
+
+    const handlePlaying = () => {
+      setIsPlaying(true);
+      setIsLoading(false);
+      setError(null);
+    };
+    
+    const handleWaiting = () => setIsLoading(true);
+    const handlePause = () => setIsPlaying(false);
+    
+    const handleError = (e) => {
+      setIsPlaying(false);
+      setIsLoading(false);
+      setError('Failed to load stream. The URL might be restricted or offline.');
+    };
+
+    audio.addEventListener('playing', handlePlaying);
+    audio.addEventListener('waiting', handleWaiting);
+    audio.addEventListener('pause', handlePause);
+    audio.addEventListener('error', handleError);
+
+    return () => {
+      audio.removeEventListener('playing', handlePlaying);
+      audio.removeEventListener('waiting', handleWaiting);
+      audio.removeEventListener('pause', handlePause);
+      audio.removeEventListener('error', handleError);
+    };
+  }, []);
+
+  // Update audio source and play when station changes
+  useEffect(() => {
+    const audio = audioRef.current;
+    if (audio && currentStation) {
+      audio.src = currentStation.url;
+      audio.volume = volume;
+      setError(null);
+      setIsLoading(true);
+      
+      const playPromise = audio.play();
+      if (playPromise !== undefined) {
+        playPromise.catch(() => {
+          setIsPlaying(false);
+          setIsLoading(false);
+          // Only show error if it's an actual fetch error, not an auto-play rejection
+          if (audio.error) {
+             setError('Failed to connect to stream.');
+          }
+        });
+      }
+    }
+  }, [currentStation]); // Ensure this only runs when currentStation changes
+
+  // Handle volume changes
+  useEffect(() => {
+    if (audioRef.current) {
+      audioRef.current.volume = volume;
+    }
+  }, [volume]);
+
+  const togglePlayPause = () => {
+    if (!audioRef.current || !currentStation) return;
+    
+    if (isPlaying) {
+      audioRef.current.pause();
+    } else {
+      audioRef.current.play().catch(e => console.error("Playback prevented:", e));
+    }
+  };
+
+  const filteredStations = useMemo(() => {
+    if (!searchQuery) return stations;
+    const lowerQuery = searchQuery.toLowerCase();
+    return stations.filter(s => s.name.toLowerCase().includes(lowerQuery));
+  }, [stations, searchQuery]);
+
+  return (
+    <div className="flex flex-col h-screen bg-slate-900 text-slate-100 font-sans">
+      {/* Hidden Audio Element */}
+      <audio ref={audioRef} preload="none" />
+
+      {/* Header */}
+      <header className="bg-slate-950 px-6 py-4 border-b border-slate-800 flex items-center justify-between shadow-sm z-10">
+        <div className="flex items-center gap-3">
+          <div className="bg-emerald-500/10 p-2 rounded-lg">
+            <Radio className="text-emerald-400 w-6 h-6" />
+          </div>
+          <h1 className="text-xl font-semibold tracking-tight">StreamPlayer</h1>
+        </div>
+        <div className="relative w-72">
+          <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400" />
+          <input
+            type="text"
+            placeholder="Search stations..."
+            value={searchQuery}
+            onChange={(e) => setSearchQuery(e.target.value)}
+            className="w-full bg-slate-800 border border-slate-700 rounded-full py-2 pl-10 pr-4 text-sm text-slate-200 focus:outline-none focus:ring-2 focus:ring-emerald-500/50 focus:border-emerald-500 transition-all placeholder:text-slate-500"
+          />
+        </div>
+      </header>
+
+      {/* Main Content (Station List) */}
+      <main className="flex-1 overflow-y-auto scrollbar-thin scrollbar-thumb-slate-700 scrollbar-track-transparent">
+        <div className="max-w-5xl mx-auto p-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          {filteredStations.map((station) => {
+            const isSelected = currentStation?.id === station.id;
+            return (
+              <button
+                key={station.id}
+                onClick={() => setCurrentStation(station)}
+                className={`group flex items-center p-4 rounded-xl border text-left transition-all ${
+                  isSelected 
+                    ? 'bg-emerald-500/10 border-emerald-500/50 shadow-sm' 
+                    : 'bg-slate-800/50 border-slate-700/50 hover:bg-slate-800 hover:border-slate-600'
+                }`}
+              >
+                <div className={`w-10 h-10 rounded-full flex items-center justify-center shrink-0 mr-4 transition-colors ${
+                  isSelected ? 'bg-emerald-500 text-slate-950' : 'bg-slate-700 text-slate-300 group-hover:bg-slate-600'
+                }`}>
+                  {isSelected && isPlaying ? (
+                    <Radio className="w-5 h-5 animate-pulse" />
+                  ) : (
+                    <Play className="w-5 h-5 ml-1" />
+                  )}
+                </div>
+                <div className="overflow-hidden">
+                  <p className={`font-medium truncate ${isSelected ? 'text-emerald-400' : 'text-slate-200'}`}>
+                    {station.name}
+                  </p>
+                  <p className="text-xs text-slate-500 truncate mt-1">
+                    {station.url.replace(/^https?:\/\//, '')}
+                  </p>
+                </div>
+              </button>
+            );
+          })}
+          {filteredStations.length === 0 && (
+            <div className="col-span-full py-12 text-center text-slate-500">
+              No stations match your search.
+            </div>
+          )}
+        </div>
+      </main>
+
+      {/* Player Controls Dock */}
+      <footer className="bg-slate-950 border-t border-slate-800 p-4 shrink-0 shadow-[0_-4px_20px_-10px_rgba(0,0,0,0.5)]">
+        <div className="max-w-5xl mx-auto flex items-center justify-between gap-6">
+          {/* Now Playing Info */}
+          <div className="flex-1 min-w-0 flex items-center gap-4">
+            {currentStation ? (
+              <>
+                <div className="w-12 h-12 rounded-lg bg-emerald-500/20 border border-emerald-500/30 flex items-center justify-center shrink-0">
+                  <Radio className="w-6 h-6 text-emerald-400" />
+                </div>
+                <div className="overflow-hidden">
+                  <p className="text-sm font-semibold text-slate-200 truncate">
+                    {currentStation.name}
+                  </p>
+                  {error ? (
+                    <p className="text-xs text-red-400 flex items-center gap-1 mt-1 truncate">
+                      <AlertCircle className="w-3 h-3 shrink-0" />
+                      {error}
+                    </p>
+                  ) : (
+                    <p className="text-xs text-emerald-500/80 mt-1 flex items-center gap-2">
+                      <span className="relative flex h-2 w-2">
+                        {isPlaying && <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>}
+                        <span className={`relative inline-flex rounded-full h-2 w-2 ${isPlaying ? 'bg-emerald-500' : 'bg-slate-600'}`}></span>
+                      </span>
+                      {isLoading ? 'Buffering...' : isPlaying ? 'Live stream active' : 'Ready to play'}
+                    </p>
+                  )}
+                </div>
+              </>
+            ) : (
+              <div className="text-slate-500 text-sm flex items-center gap-3">
+                <div className="w-12 h-12 rounded-lg bg-slate-800/50 border border-slate-700/50 flex items-center justify-center">
+                  <Radio className="w-6 h-6 opacity-50" />
+                </div>
+                Select a station to start listening
+              </div>
+            )}
+          </div>
+
+          {/* Main Controls */}
+          <div className="flex items-center justify-center gap-4 flex-1">
+            <button
+              onClick={togglePlayPause}
+              disabled={!currentStation}
+              className={`w-14 h-14 rounded-full flex items-center justify-center focus:outline-none focus:ring-4 focus:ring-emerald-500/20 transition-all ${
+                currentStation 
+                  ? 'bg-emerald-500 hover:bg-emerald-400 text-slate-950 shadow-lg shadow-emerald-500/20' 
+                  : 'bg-slate-800 text-slate-600 cursor-not-allowed'
+              }`}
+            >
+              {isLoading ? (
+                <Loader2 className="w-6 h-6 animate-spin" />
+              ) : isPlaying ? (
+                <Pause className="w-6 h-6" />
+              ) : (
+                <Play className="w-6 h-6 ml-1" />
+              )}
+            </button>
+          </div>
+
+          {/* Volume Control */}
+          <div className="flex-1 flex items-center justify-end gap-3 min-w-[150px]">
+            <button 
+              onClick={() => setVolume(volume === 0 ? 0.8 : 0)}
+              className="text-slate-400 hover:text-slate-200 transition-colors focus:outline-none"
+            >
+              {volume === 0 ? <VolumeX className="w-5 h-5" /> : <Volume2 className="w-5 h-5" />}
+            </button>
+            <input
+              type="range"
+              min="0"
+              max="1"
+              step="0.01"
+              value={volume}
+              onChange={(e) => setVolume(parseFloat(e.target.value))}
+              className="w-24 h-1.5 bg-slate-700 rounded-lg appearance-none cursor-pointer accent-emerald-500 hover:accent-emerald-400 focus:outline-none focus:ring-2 focus:ring-emerald-500/50"
+              aria-label="Volume Control"
+            />
+          </div>
+        </div>
+      </footer>
+    </div>
+  );
+}
+
+```

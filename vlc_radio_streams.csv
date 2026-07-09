@@ -1,0 +1,72 @@
+Name,URL,Genre,Language,Country
+,,,,
+BBC World Service,http://stream.live.vc.bbc.co.uk/bbc_world_service,News/Talk,English,United Kingdom
+BBC Radio 1,http://stream.live.vc.bbc.co.uk/bbc_radio_one,Pop/Charts,English,United Kingdom
+WNYC FM,http://fm939.wnyc.org/wnycfm-app.aac,Public Radio/News,English,United States
+KEXP FM,https://kexp-mp3-128.streamguys1.com/kexp128.mp3,Alternative/Indie,English,United States
+NPR National Public Radio,https://npr-ice.streamguys1.com/live.mp3,News/Talk,English,United States
+SomaFM Groove Salad,https://ice1.somafm.com/groovesalad-128-mp3,Ambient/Chillout,English,United States
+SomaFM Indie Pop Rocks!,https://ice1.somafm.com/indiepop-128-mp3,Indie Rock,English,United States
+FIP Radio,https://stream.radiofrance.fr/fip/fip.mp3,Eclectic/Jazz/World,French,France
+France Inter,https://stream.radiofrance.fr/franceinter/franceinter.mp3,News/Talk/Culture,French,France
+Radio Swiss Jazz,https://stream.srg-ssr.ch/m/rsj/mp3_128,Jazz,Multilingual,Switzerland
+Radio Swiss Classic,https://stream.srg-ssr.ch/m/rsc_de/mp3_128,Classical,Multilingual,Switzerland
+Deutsche Welle (DW) English,https://livestream.dw.com/dwradio_eng.mp3,World News,English,Germany
+Deutschlandfunk,https://dradio-edge-209a-fra-lg-cdn.cast.addradio.de/dradio/dlf/live/mp3/128/stream.mp3,News/Talk/Culture,German,Germany
+RTE Radio 1,http://streaming.rte.ie/rte1,News/Talk/Pop,English,Ireland
+Triple J,https://icecast.abc.net.au/triplej.mp3,Alternative/Youth,English,Australia
+ABC NewsRadio,https://icecast.abc.net.au/newsradio.mp3,News,English,Australia
+CBC Radio One Toronto,https://cbcliveradio.akamaized.net/cbc_r1_tor/playlist.m3u8,Public Radio/News,English,Canada
+Chillin FM,http://stream.chillin.fm:8000/stream,Chillout/Lounge,English,Global
+Jazz24,https://live.knkx.org/jazz24.mp3,Jazz,English,United States
+Classic FM,https://stream-ice.musicradio.com/ClassicFMMP3,Classical,English,United Kingdom
+Rock Antenne,https://stream.rockantenne.de/rockantenne/stream/mp3,Rock,German,Germany
+Radio Paradise (Main Mix),https://stream.radioparadise.com/mp3-192,Eclectic Rock/Mellow,English,United States
+Antenne Bayern,https://stream.antenne.de/antenne-bayern/stream/mp3,Pop/Top 40,German,Germany
+RAI Radio 1,https://icestreaming.rai.it/1.mp3,News/Talk,Italian,Italy
+Cadena SER,https://25613.live.streamtheworld.com/CADENASER.mp3,News/Talk/Sports,Spanish,Spain
+RTVE Radio Nacional,https://rtveradio-live.akamaized.net/rne_rne_main.mp3,News/Culture,Spanish,Spain
+Chillhop Radio,https://stream.chillhop.com/wavy.mp3,Lofi/Chillhop,English,Global
+TSF Jazz,http://tsfjazz.ice.infomaniak.ch/tsfjazz-high.mp3,Jazz,French,France
+Virgin Radio UK,https://virginradio.co.uk/stream,Rock/Pop,English,United Kingdom
+Capital FM London,https://stream-ice.musicradio.com/CapitalUKMP3,Top 40/Pop,English,United Kingdom
+,,,,
+```csv,,,,
+"Name,URL,Genre,Language,Country",,,,
+"BBC World Service,http://stream.live.vc.bbc.co.uk/bbc_world_service,News/Talk,English,United Kingdom",,,,
+"BBC Radio 1,http://stream.live.vc.bbc.co.uk/bbc_radio_one,Pop/Charts,English,United Kingdom",,,,
+"WNYC FM,http://fm939.wnyc.org/wnycfm-app.aac,Public Radio/News,English,United States",,,,
+"KEXP FM,https://kexp-mp3-128.streamguys1.com/kexp128.mp3,Alternative/Indie,English,United States",,,,
+"NPR National Public Radio,https://npr-ice.streamguys1.com/live.mp3,News/Talk,English,United States",,,,
+"SomaFM Groove Salad,https://ice1.somafm.com/groovesalad-128-mp3,Ambient/Chillout,English,United States",,,,
+"SomaFM Indie Pop Rocks!,https://ice1.somafm.com/indiepop-128-mp3,Indie Rock,English,United States",,,,
+"FIP Radio,https://stream.radiofrance.fr/fip/fip.mp3,Eclectic/Jazz/World,French,France",,,,
+"France Inter,https://stream.radiofrance.fr/franceinter/franceinter.mp3,News/Talk/Culture,French,France",,,,
+"Radio Swiss Jazz,https://stream.srg-ssr.ch/m/rsj/mp3_128,Jazz,Multilingual,Switzerland",,,,
+"Radio Swiss Classic,https://stream.srg-ssr.ch/m/rsc_de/mp3_128,Classical,Multilingual,Switzerland",,,,
+"Radio Swiss Pop,https://stream.srg-ssr.ch/m/rsp/mp3_128,Pop,Multilingual,Switzerland",,,,
+"RTE Radio 1,http://streaming.rte.ie/rte1,News/Talk/Pop,English,Ireland",,,,
+"Triple J,https://icecast.abc.net.au/triplej.mp3,Alternative/Youth,English,Australia",,,,
+"ABC NewsRadio,https://icecast.abc.net.au/newsradio.mp3,News,English,Australia",,,,
+"CBC Radio One Toronto,https://cbcliveradio.akamaized.net/cbc_r1_tor/playlist.m3u8,Public Radio/News,English,Canada",,,,
+"Chillin FM,http://stream.chillin.fm:8000/stream,Chillout/Lounge,English,Global",,,,
+"Jazz24,https://live.knkx.org/jazz24.mp3,Jazz,English,United States",,,,
+"Classic FM,https://stream-ice.musicradio.com/ClassicFMMP3,Classical,English,United Kingdom",,,,
+"Rock Antenne,https://stream.rockantenne.de/rockantenne/stream/mp3,Rock,German,Germany",,,,
+"Radio Paradise (Main Mix),https://stream.radioparadise.com/mp3-192,Eclectic Rock/Mellow,English,United States",,,,
+"Antenne Bayern,https://stream.antenne.de/antenne-bayern/stream/mp3,Pop/Top 40,German,Germany",,,,
+"RAI Radio 1,https://icestreaming.rai.it/1.mp3,News/Talk,Italian,Italy",,,,
+"Cadena SER,https://25613.live.streamtheworld.com/CADENASER.mp3,News/Talk/Sports,Spanish,Spain",,,,
+"WFMU 91.1 Freeform,https://stream0.wfmu.org/freeform-128k,Freeform,English,United States",,,,
+"KCRW Eclectic24,https://kcrw.streamguys1.com/eclectic24_aac,Eclectic/Alternative,English,United States",,,,
+"NTS Radio 1,https://stream-relay-geo.ntslive.net/stream,Eclectic/DJ,English,United Kingdom",,,,
+"Worldwide FM,https://worldwidefm.out.airtime.pro/worldwidefm_a,Global/DJ,English,Global",,,,
+"Resonance FM,https://stream.resonance.fm/resonance128,Experimental/Arts,English,United Kingdom",,,,
+"Venice Classic Radio,https://17473.live.streamtheworld.com/VENICECLASSIC.mp3,Classical,Italian,Italy",,,,
+"Linn Jazz,https://radio.linn.co.uk/listen/linn-jazz/stream,Jazz,English,United Kingdom",,,,
+"Linn Classical,https://radio.linn.co.uk/listen/linn-classical/stream,Classical,English,United Kingdom",,,,
+"OpenLab Radio,https://radio.openlab.fm/stream,Electronic/Downtempo,English,Spain",,,,
+"Nightwave Plaza,https://radio.plaza.one/mp3,Vaporwave/Ambient,English,Global",,,,
+"The Lot Radio,https://thelotradio.out.airtime.pro/thelotradio_a,Electronic/Underground,English,United States",,,,
+,,,,
+```,,,,
